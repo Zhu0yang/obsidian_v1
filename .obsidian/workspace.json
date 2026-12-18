@@ -20,21 +20,8 @@
               "icon": "lucide-file",
               "title": "PPO：近端策略优化"
             }
-          },
-          {
-            "id": "fcc181c3c2b8a74c",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "assets/测试图片/file-20261218173907772.png"
-              },
-              "icon": "lucide-image",
-              "title": "file-20261218173907772"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,7 +99,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "assets/测试图片/file-20261218173907772.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -131,7 +117,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "assets/测试图片/file-20261218173907772.png",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -174,7 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "assets/测试图片/file-20261218173907772.png",
+                "file": "测试图片.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,8 +187,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fcc181c3c2b8a74c",
+  "active": "85764fdd3961dce9",
   "lastOpenFiles": [
+    "file-20261218174550880.png",
     "测试图片.md",
     "assets/测试图片/file-20261218173907772.png",
     "assets/测试图片",
