@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PPO：近端策略优化.md",
+                "file": "持续模仿导航知识库/实验室/README.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PPO：近端策略优化"
+              "title": "README"
             }
           }
         ]
@@ -187,8 +187,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "85764fdd3961dce9",
+  "active": "194b4d577a8b7743",
   "lastOpenFiles": [
+    "持续模仿导航知识库/实验室/运行记录.md",
+    "持续模仿导航知识库/课程/03-模仿学习.md",
+    "持续模仿导航知识库/课程/02-网络与数据.md",
+    "持续模仿导航知识库/课程/01-从代码到梯度.md",
+    "PPO：近端策略优化.md",
     "file-20261218174550880.png",
     "测试图片.md",
     "assets/测试图片/file-20261218173907772.png",
@@ -199,7 +204,6 @@
     "assets/未命名",
     "file-20261218173659926.png",
     "file-20261218173336958.png",
-    "PPO：近端策略优化.md",
     "未命名",
     "file-20261218173308393.png",
     "file-20261218173205126.png",
