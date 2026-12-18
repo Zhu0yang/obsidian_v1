@@ -1,7 +1,6 @@
 # PPO：近端策略优化（Proximal Policy Optimization）笔记
 
 > 强化学习中基于策略（policy-based）的一类经典算法，由 OpenAI 提出，用于在训练过程中既高效更新策略，又不至于让更新幅度过大导致训练崩溃。
-
 ---
 
 ## 1. 基本设定：输入、输出与训练依据

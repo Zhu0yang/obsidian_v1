@@ -7,7 +7,7 @@
   "shouldDeleteConflictingAttachments": false,
   "shouldDeleteEmptyNoteFolders": false,
   "shouldHandleDeletions": false,
-  "shouldHandleRenames": false,
+  "shouldHandleRenames": true,
   "shouldRenameAttachmentFiles": false,
   "shouldRenameAttachmentFolder": false,
   "shouldRescueSharedAttachments": false,
