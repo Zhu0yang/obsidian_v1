@@ -11,14 +11,12 @@
             "id": "194b4d577a8b7743",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "持续模仿导航知识库/精读/01-CVLN-序列回放.md",
-                "mode": "preview",
-                "source": false
+                "file": "Dagger_CN.pdf"
               },
-              "icon": "lucide-file",
-              "title": "01-CVLN-序列回放"
+              "icon": "lucide-file-text",
+              "title": "Dagger_CN"
             }
           }
         ]
@@ -189,6 +187,11 @@
   },
   "active": "194b4d577a8b7743",
   "lastOpenFiles": [
+    "Dagger.pdf",
+    "Dagger.pdf.crdownload",
+    "持续模仿导航知识库/00-零基础入门/01-模仿学习.md",
+    "持续模仿导航知识库/精读/01-CVLN-序列回放.md",
+    "Dagger_CN.pdf",
     "持续模仿导航知识库/课程/06-具身导航.md",
     "持续模仿导航知识库/课程/05-持续模仿.md",
     "持续模仿导航知识库/课程/04-持续学习.md",
